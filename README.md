@@ -4,6 +4,10 @@ Módulo para **WIM (WoW Instant Messenger) 3.6.18** en **World of Warcraft 5.4.8
 
 **Módulo:** warrinton — Discord: @warrinton
 
+![Ventana de WIM con los botones RU / EN e historial](docs/captura-juego.png)
+
+*Ventana de susurros de WIM con los botones RU, EN y el de historial junto a la caja de texto.*
+
 > Este repositorio **no incluye WIM**. WIM es de sus autores (Pazza; actualizado por Sylvanaar y MysticalOS) y tiene todos los derechos reservados. Aquí solo está el módulo nuevo y las dos líneas que hay que añadir a tu WIM 3.6.18.
 
 ## Qué añade
