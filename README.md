@@ -13,7 +13,7 @@ Módulo para **WIM (WoW Instant Messenger) 3.6.18** en **World of Warcraft 5.4.8
 | | Qué es | Descarga directa | Cómo se instala |
 |---|---|---|---|
 | **1** | **WIM 3.6.18-ruen2** — WIM completo con el módulo ya instalado. Lo más fácil. | [WIM-3.6.18-ruen2.zip](descargas/WIM-3.6.18-ruen2.zip?raw=1) | [Ir a la instalación ↓](#instalar-wim) |
-| **2** | **Solo el módulo** — para añadirlo a tu propio WIM 3.6.18. | [wim3618ruen2_mod-main.zip](https://github.com/supermoko/wim3618ruen2_mod/archive/refs/heads/main.zip) | [Ir a la instalación ↓](#instalar-modulo) |
+| **2** | **Solo el módulo** — si ya tienes WIM 3.6.18: descomprimir y reemplazar 3 archivos. | [WIM-3.6.18-ruen2-solo-modulo.zip](descargas/WIM-3.6.18-ruen2-solo-modulo.zip?raw=1) | [Ir a la instalación ↓](#instalar-modulo) |
 | **3** | **RuEn Translator** — *adicional*, para los botones RU / EN y los susurros traducidos. | [RuENTranslator-main.zip](https://github.com/supermoko/RuENTranslator/archive/refs/heads/main.zip) | [Ir a la instalación ↓](#instalar-ruen) |
 | **4** | **Fuente Universal para ElvUI** — *opcional*, para ver ruso, chino, etc. **Solo funciona con ElvUI 2.76 instalado**, y la fuente hay que elegirla a mano después. | [ElvUI-FuenteUniversal-main.zip](https://github.com/supermoko/ElvUI-FuenteUniversal/archive/refs/heads/main.zip) | [Ir a la instalación ↓](#instalar-fuente) |
 
@@ -25,7 +25,7 @@ Usa la **opción 1 o la 2**, no las dos.
   - [Qué añade](#que-anade)
   - [Requisitos](#requisitos)
   - [Instalación fácil: WIM ya preparado](#instalar-wim)
-  - [Instalación manual: solo el módulo](#instalar-modulo)
+  - [Solo el módulo: reemplazar archivos en tu WIM](#instalar-modulo)
 - **Instalaciones adicionales**
   - [RuEn Translator](#instalar-ruen)
   - [Fuente Universal para ElvUI](#instalar-fuente)
@@ -62,27 +62,43 @@ WIM 3.6.18 con el módulo y los dos cambios ya hechos (versión `3.6.18-ruen2`).
 5. Cierra el juego por completo y vuelve a abrirlo.
 
 <a id="instalar-modulo"></a>
-## Instalación manual: solo el módulo
+## Solo el módulo: reemplazar archivos en tu WIM
 
-Para quien ya tiene WIM 3.6.18 y prefiere añadir el módulo a mano.
+Para quien **ya tiene WIM 3.6.18** instalado. No hay que editar nada: solo copiar y reemplazar.
 
-**1. Copia el módulo.** Descarga [wim3618ruen2_mod-main.zip](https://github.com/supermoko/wim3618ruen2_mod/archive/refs/heads/main.zip) y copia `WIM/Modules/RuEnTranslator.lua` en tu carpeta `Interface\AddOns\WIM\Modules\`.
+1. Descarga [WIM-3.6.18-ruen2-solo-modulo.zip](descargas/WIM-3.6.18-ruen2-solo-modulo.zip?raw=1).
+2. Abre el zip y copia la carpeta **`WIM`** en `World of Warcraft\Interface\AddOns\`.
+3. Cuando Windows pregunte, elige **Reemplazar los archivos en el destino**.
+4. Instala también [RuEn Translator](#instalar-ruen) si aún no lo tienes.
+5. Cierra el juego por completo y vuelve a abrirlo.
 
-**2. Edita `WIM\Modules\Includes.xml`.** Abre el archivo con el Bloc de notas y añade esta línea justo antes de `</Ui>`:
+El zip solo trae 3 archivos; el resto de tu WIM no se toca:
+
+| Archivo | Qué es |
+|---|---|
+| `WIM\Modules\RuEnTranslator.lua` | El módulo (nuevo) |
+| `WIM\Modules\Includes.xml` | Carga el módulo |
+| `WIM\WIM.toc` | Hace que RuEn Translator y ElvUI se carguen antes que WIM |
+
+> ⚠️ Solo para **WIM 3.6.18**. Con otra versión de WIM, usa la [descarga 1](#instalar-wim) (WIM completo ya preparado).
+
+<details>
+<summary><b>Para usuarios avanzados:</b> hacer los cambios a mano</summary>
+
+1. Copia `WIM/Modules/RuEnTranslator.lua` en `Interface\AddOns\WIM\Modules\`.
+2. En `WIM\Modules\Includes.xml`, añade esta línea justo antes de `</Ui>`:
 
 ```xml
     <Script file="RuEnTranslator.lua"/>
 ```
 
-**3. Edita `WIM\WIM.toc`.** Busca la línea que empieza por `## OptionalDeps:` y añade `RuEnTranslator, ElvUI, ` justo después de los dos puntos. Debe quedar así:
+3. En `WIM\WIM.toc`, añade `RuEnTranslator, ElvUI, ` justo después de `## OptionalDeps:`. Debe quedar así:
 
 ```
 ## OptionalDeps: RuEnTranslator, ElvUI, LibStub, CallbackHandler-1.0, ChatThrottleLib, LibSharedMedia-3.0, LibWho-2.0, LibChatHandler-1.0, Astrolabe, LibChatAnims
 ```
 
-Esto hace que RuEn Translator y ElvUI se carguen antes que WIM.
-
-Guarda los dos archivos y entra al juego (o escribe `/reload`).
+</details>
 
 ---
 
