@@ -1,3 +1,4 @@
 *.zip
+!descargas/*.zip
 .DS_Store
 Thumbs.db
