@@ -15,7 +15,7 @@ Módulo para **WIM (WoW Instant Messenger) 3.6.18** en **World of Warcraft 5.4.8
 | **1** | **WIM 3.6.18-ruen2** — WIM completo con el módulo ya instalado. Lo más fácil. | [WIM-3.6.18-ruen2.zip](descargas/WIM-3.6.18-ruen2.zip?raw=1) | [Ir a la instalación ↓](#instalar-wim) |
 | **2** | **Solo el módulo** — para añadirlo a tu propio WIM 3.6.18. | [wim3618ruen2_mod-main.zip](https://github.com/supermoko/wim3618ruen2_mod/archive/refs/heads/main.zip) | [Ir a la instalación ↓](#instalar-modulo) |
 | **3** | **RuEn Translator** — *adicional*, para los botones RU / EN y los susurros traducidos. | [RuENTranslator-main.zip](https://github.com/supermoko/RuENTranslator/archive/refs/heads/main.zip) | [Ir a la instalación ↓](#instalar-ruen) |
-| **4** | **Fuente Universal para ElvUI** — *opcional*, para ver ruso, chino, etc. | [ElvUI-FuenteUniversal-main.zip](https://github.com/supermoko/ElvUI-FuenteUniversal/archive/refs/heads/main.zip) | [Ir a la instalación ↓](#instalar-fuente) |
+| **4** | **Fuente Universal para ElvUI** — *opcional*, para ver ruso, chino, etc. **Solo funciona con ElvUI 2.76 instalado**, y la fuente hay que elegirla a mano después. | [ElvUI-FuenteUniversal-main.zip](https://github.com/supermoko/ElvUI-FuenteUniversal/archive/refs/heads/main.zip) | [Ir a la instalación ↓](#instalar-fuente) |
 
 Usa la **opción 1 o la 2**, no las dos.
 
@@ -41,7 +41,7 @@ Usa la **opción 1 o la 2**, no las dos.
 - **Botones RU / EN** en cada ventana de susurros, como en el chat normal: clic izquierdo traduce tu texto para revisarlo, clic derecho traduce y envía, y Mayús + clic deshace. Qué botones se ven se decide en RuEn Translator (pestaña Escribir).
 - **Susurros traducidos** dentro de las ventanas de WIM. No hace falta nada más: WIM pasa cada susurro por los filtros del chat y RuEn Translator es uno de ellos.
 - **Historial en ventana aparte:** un botón abre toda la conversación, con sus traducciones, para leerla o copiarla (Ctrl+A, Ctrl+C). Con **ElvUI** usa su ventana de historial; sin ElvUI, una ventana propia. Funciona aunque no tengas RuEn Translator.
-- **Fuente:** WIM elige sus fuentes con LibSharedMedia, así que si tienes la [fuente Universal](#instalar-fuente) instalada, aparece en sus opciones.
+- **Fuente:** WIM elige sus fuentes con LibSharedMedia, así que si tienes la [fuente Universal](#instalar-fuente) instalada (requiere ElvUI 2.76), aparece en sus opciones y puedes seleccionarla a mano.
 
 <a id="requisitos"></a>
 ## Requisitos
@@ -102,11 +102,19 @@ Más información en el repositorio de [RuEn Translator](https://github.com/supe
 <a id="instalar-fuente"></a>
 ## Fuente Universal para ElvUI — opcional
 
-Para ver bien nombres y mensajes en ruso, griego, chino, japonés o coreano. Requiere **ElvUI 2.76**.
+Para ver bien nombres y mensajes en ruso, griego, chino, japonés o coreano.
 
-1. Descarga [ElvUI-FuenteUniversal-main.zip](https://github.com/supermoko/ElvUI-FuenteUniversal/archive/refs/heads/main.zip).
-2. Copia la carpeta **`ElvUI`** (la que está dentro de `ElvUI-FuenteUniversal-main`) en `World of Warcraft\Interface\AddOns\` y acepta reemplazar los archivos.
-3. En el juego, elige la fuente **Universal** en ElvUI (`/ec`) y en las opciones de WIM.
+> ⚠️ **Antes de instalarla:**
+> - **Solo funciona si tienes el addon ElvUI instalado**, y tiene que ser **la versión 2.76** para WoW 5.4.8. No es un addon independiente: añade la fuente a tu ElvUI. Sin ElvUI, o con otra versión de ElvUI, **no la instales** (reemplaza un archivo de ElvUI 2.76 y podría estropear otra versión).
+> - **No se activa sola.** Después de instalarla tienes que **elegir la fuente «Universal» a mano** en cada sitio donde la quieras usar.
+
+1. Comprueba que tienes **ElvUI 2.76** (en el juego aparece en *Interfaz > AddOns*, o en la lista de addons de la pantalla de personajes).
+2. Descarga [ElvUI-FuenteUniversal-main.zip](https://github.com/supermoko/ElvUI-FuenteUniversal/archive/refs/heads/main.zip).
+3. Copia la carpeta **`ElvUI`** (la que está dentro de `ElvUI-FuenteUniversal-main`) en `World of Warcraft\Interface\AddOns\` y acepta reemplazar los archivos.
+4. Cierra el juego por completo y vuelve a abrirlo.
+5. **Selecciona la fuente a mano:**
+   - En **ElvUI**: escribe `/ec` y, en cada apartado donde la quieras (General, Chat, Marcos de unidad, Placas de nombre…), cambia la fuente a **Universal**.
+   - En **WIM**: abre sus opciones y elige **Universal** en la fuente de las ventanas.
 
 Más información en el repositorio de la [Fuente Universal](https://github.com/supermoko/ElvUI-FuenteUniversal).
 
